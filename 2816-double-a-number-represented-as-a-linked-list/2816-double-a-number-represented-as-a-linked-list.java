@@ -24,30 +24,32 @@ class Solution {
     public ListNode doubleIt(ListNode head) {
         head = reverse(head);
         
-        ListNode dummy = new ListNode(-1);
-        ListNode curr = dummy;
-        ListNode temp = head;
-         int carry = 0;
+        //ListNode dummy = new ListNode(-1);
+        ListNode curr = head;
+        ListNode temp = null;
+        int carry = 0;
 
-        while(temp != null){
-            int value = temp.val;
+        while(curr != null){
+            int value = curr.val;
             int sum = value*2+carry;
             int digit = sum%10;
 
-            curr.next = new ListNode(digit);
+            //curr.next = new ListNode(digit);
+            //curr = curr.next;
+            curr.val = digit;
+            temp = curr;
             curr = curr.next;
-            temp = temp.next;
 
             carry = sum/10;
         }
 
-        if(temp == null && carry > 0){
-            curr.next = new ListNode(carry);
+        if(curr == null && carry > 0){
+            temp.next = new ListNode(carry);
         }
 
-        dummy = dummy.next;
+        
 
-        head = reverse(dummy);
+        head = reverse(head);
         return head;
 
     }
