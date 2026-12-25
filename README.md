@@ -10,12 +10,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0055-jump-game) |
 | [0090-subsets-ii](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0090-subsets-ii) |
 | [0162-find-peak-element](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0162-find-peak-element) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0216-combination-sum-iii](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0216-combination-sum-iii) |
 | [0704-binary-search](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0704-binary-search) |
 ## Binary Search
 |  |
 | ------- |
 | [0162-find-peak-element](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0162-find-peak-element) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0704-binary-search](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0704-binary-search) |
 ## Two Pointers
 |  |
@@ -29,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0160-intersection-of-two-linked-lists) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0234-palindrome-linked-list](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0443-string-compression) |
