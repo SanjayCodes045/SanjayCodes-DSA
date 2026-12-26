@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0881-boats-to-save-people) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2938-separate-black-and-white-balls](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/2938-separate-black-and-white-balls) |
 ## String
 |  |
 | ------- |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0680-valid-palindrome-ii) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [2938-separate-black-and-white-balls](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/2938-separate-black-and-white-balls) |
 ## Hash Table
 |  |
 | ------- |
@@ -110,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0055-jump-game) |
 | [0680-valid-palindrome-ii](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0680-valid-palindrome-ii) |
 | [0881-boats-to-save-people](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0881-boats-to-save-people) |
+| [2938-separate-black-and-white-balls](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/2938-separate-black-and-white-balls) |
 ## String Matching
 |  |
 | ------- |
