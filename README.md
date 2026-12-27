@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0387-first-unique-character-in-a-string) |
+| [0394-decode-string](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0394-decode-string) |
 | [0443-string-compression](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0443-string-compression) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0567-permutation-in-string](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0567-permutation-in-string) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0042-trapping-rain-water) |
 | [0071-simplify-path](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0071-simplify-path) |
 | [0234-palindrome-linked-list](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0234-palindrome-linked-list) |
+| [0394-decode-string](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0394-decode-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/1910-remove-all-occurrences-of-a-substring) |
@@ -166,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0025-reverse-nodes-in-k-group](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0025-reverse-nodes-in-k-group) |
 | [0206-reverse-linked-list](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0234-palindrome-linked-list) |
+| [0394-decode-string](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0394-decode-string) |
 | [0509-fibonacci-number](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
