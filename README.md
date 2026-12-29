@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0394-decode-string](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0402-remove-k-digits) |
 | [0443-string-compression](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0443-string-compression) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0567-permutation-in-string](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0567-permutation-in-string) |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0071-simplify-path](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0071-simplify-path) |
 | [0234-palindrome-linked-list](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0402-remove-k-digits) |
 | [0739-daily-temperatures](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -134,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0055-jump-game) |
+| [0402-remove-k-digits](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0402-remove-k-digits) |
 | [0680-valid-palindrome-ii](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0680-valid-palindrome-ii) |
 | [0881-boats-to-save-people](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0881-boats-to-save-people) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -263,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0042-trapping-rain-water) |
+| [0402-remove-k-digits](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0402-remove-k-digits) |
 | [0739-daily-temperatures](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0901-online-stock-span) |
 | [1019-next-greater-node-in-linked-list](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/1019-next-greater-node-in-linked-list) |
