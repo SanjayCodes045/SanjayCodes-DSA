@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0394-decode-string) |
 | [0739-daily-temperatures](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/1910-remove-all-occurrences-of-a-substring) |
@@ -260,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0042-trapping-rain-water) |
 | [0739-daily-temperatures](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0901-online-stock-span) |
 ## Quicksort
 |  |
 | ------- |
@@ -272,4 +274,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0005-longest-palindromic-substring) |
+## Design
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0901-online-stock-span) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
