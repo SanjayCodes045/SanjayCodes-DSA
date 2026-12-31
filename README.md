@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0216-combination-sum-iii](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0216-combination-sum-iii) |
 | [0704-binary-search](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0704-binary-search) |
+| [0735-asteroid-collision](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0739-daily-temperatures) |
 | [0881-boats-to-save-people](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0881-boats-to-save-people) |
 | [1019-next-greater-node-in-linked-list](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/1019-next-greater-node-in-linked-list) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0402-remove-k-digits) |
+| [0735-asteroid-collision](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -124,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0735-asteroid-collision](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0735-asteroid-collision) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/2181-merge-nodes-in-between-zeros) |
 ## Queue
