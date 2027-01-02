@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [2211-count-collisions-on-a-road](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/2211-count-collisions-on-a-road) |
 | [2938-separate-black-and-white-balls](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/2938-separate-black-and-white-balls) |
 ## Hash Table
 |  |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1472-design-browser-history](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/1472-design-browser-history) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [2211-count-collisions-on-a-road](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/2211-count-collisions-on-a-road) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Simulation
 |  |
@@ -133,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/0735-asteroid-collision) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/2181-merge-nodes-in-between-zeros) |
+| [2211-count-collisions-on-a-road](https://github.com/SanjayCodes045/SanjayCodes-DSA/tree/master/2211-count-collisions-on-a-road) |
 ## Queue
 |  |
 | ------- |
